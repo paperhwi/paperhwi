@@ -6,7 +6,7 @@
 
 ### Jong-Hwi Kim (김종휘)
 
-**Integrated MS/PhD Candidate**, School of Biological Sciences, Seoul National University (Laboratory of Development & Disease Modeling)  
+**PhD Candidate**, School of Biological Sciences, Seoul National University (Laboratory of Development & Disease Modeling)  
 **Member**, [Virtual Human Lab](https://www.virtualhumanlab.com/ko/) · **Founder & Bio Data Analyst**, [MediBioDraft](https://paperhwi.github.io/consulting/)
 
 > *Self driven researcher in the post singularity era — reading biological systems across the wet bench and the terminal.*
